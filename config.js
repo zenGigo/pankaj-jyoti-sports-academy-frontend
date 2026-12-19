@@ -7,4 +7,4 @@
 // when the backend runs on the same host, and the page still shows its
 // built-in content if the backend is not reachable yet.
 // ---------------------------------------------------------------------------
-window.PJSA_API_BASE = '';
+window.PJSA_API_BASE = 'https://pjsabackend.aadilzehen7549.workers.dev';
