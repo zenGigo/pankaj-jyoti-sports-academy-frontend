@@ -95,10 +95,6 @@ function renderAll() {
   $('heroSub').textContent = c.hero_subtitle || '';
   $('aboutText').textContent = c.about_text || '';
   $('missionText').textContent = c.mission_text || '';
-  $('topPhone').textContent = '📞 ' + (c.phone || '');
-  $('topPhone').href = 'tel:' + (c.phone || '').replace(/\D/g, '');
-  $('topEmail').textContent = '✉️ ' + (c.email || '');
-  $('topEmail').href = 'mailto:' + (c.email || '');
   $('contactPhone').textContent = c.phone || '';
   $('contactEmail').textContent = c.email || '';
   $('mailLink').href = 'mailto:' + (c.email || '');
