@@ -1,0 +1,13 @@
+{
+  "name": "pankaj-jyoti-sports-academy-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pankaj Jyoti Sports Academy — public frontend (Cloudflare Pages, static)",
+  "scripts": {
+    "dev": "wrangler pages dev . --port 8788",
+    "deploy": "wrangler pages deploy . --project-name=pankaj-jyoti-sports-academy-frontend"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}
